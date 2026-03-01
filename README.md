@@ -64,6 +64,7 @@
 - [aider](https://aider.chat/) - AI pair programming in your terminal.
 - [codename goose](https://block.github.io/goose/) - Local, on-machine AI Agent that allows you to use any LLM and add any MCP servers as extensions
 - [MyCoder.ai](https://github.com/drivecore/mycoder) - Open source AI-powered coding assistant with Git and GitHub integration, featuring parallel execution and self-modification capabilities.
+- [OpenPaw](https://github.com/daxaur/openpaw) - Open-source CLI tool (npx pawmode) that turns Claude Code into a personal assistant with 38 skills including email, calendar, Spotify, smart home, Slack, and more.
 
 ## Documentation for AI Coding
 
